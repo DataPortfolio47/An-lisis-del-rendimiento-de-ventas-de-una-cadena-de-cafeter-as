@@ -16,5 +16,8 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 #### Nota: Los resultados de este apartado corresponden a "Lower Manhattan", la sucursal seleccionada durante el análisis. El dashboard permite cambiar la sucursal mediante un filtro interactivo.
 
 
+## 🛠️ Herramientas Utilizadas
+
+
 
 

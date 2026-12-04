@@ -7,8 +7,8 @@ Este proyecto analiza el desempeño de ventas de una cadena de cafeterías a par
 
 El objetivo principal de este proyecto es ayudar a los equipos administrativos de la cadena de cafeterías a entender el comportamiento dinámico de sus ventas. Se busca identificar los productos que mejor se venden, la evolución de sus ingresos a lo largo de seis meses, qué días de la semana y horarios presentan mayor actividad comercial en cada sucursal, entre otros datos relevantes para el negocio.
 
-## <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/db4498e9-985d-4fd9-9836-3e21f0078029" />
- Principales Hallazgos
+## 🔍  Principales Hallazgos 
+ 
 
 En la sucursal de Lower Manhattan, los ingresos aumentaron de 26,543 dólares en enero a 54,445 dólares en junio, lo que representa un crecimiento acumulado del 105.1%. Además, las categorías de Coffee y Tea concentraron aproximadamente el 67.2% de las transacciones. Barista Espresso lideró el ranking de los 15 tipos de producto analizados, tanto en número de transacciones como en ingresos. 
 

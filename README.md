@@ -9,7 +9,7 @@ El objetivo principal de este proyecto es ayudar a los equipos administrativos d
 
 ## Principales Hallazgos
 
-El análisis preliminar de los datos ayudó a identificar patrones relevantes en el comportamiento de las ventas. En la sucursal de Lower Manhattan, los ingresos aumentaron de 26,543 dólares en enero a 54,445 dólares en junio, lo que representa un crecimiento acumulado del 105.1%. Además, las categorías de Coffee y Tea concentraron aproximadamente el 67.2% de las transacciones. Barista Espresso lideró el ranking de los 15 tipos de producto analizados, tanto en número de transacciones como en ingresos. 
+En la sucursal de Lower Manhattan, los ingresos aumentaron de 26,543 dólares en enero a 54,445 dólares en junio, lo que representa un crecimiento acumulado del 105.1%. Además, las categorías de Coffee y Tea concentraron aproximadamente el 67.2% de las transacciones. Barista Espresso lideró el ranking de los 15 tipos de producto analizados, tanto en número de transacciones como en ingresos. 
 
 También se encontró que los lunes registraron la mayor actividad comercial, con 7,136 transacciones. La hora de mayor actividad fue a las 10:00 a. m., con 6,297 transacciones. Estos resultados ayudan a reconocer patrones temporales de consumo y diferencias en el desempeño de los productos y categorías.
 

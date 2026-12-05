@@ -34,7 +34,7 @@ Después, organicé en detalle los datos de las cafeterías en tablas dinámicas
  
 - Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los momentos de mayor actividad de los clientes.
  
-- Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría, además de que creé un ranking de los 15 principales tipos de producto.
+- Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría, además de que creé un ranking de los 15 principales tipos de producto con mejores rendimiento en transacciones e ingresos.
  
 - Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de cafeterías. 
 

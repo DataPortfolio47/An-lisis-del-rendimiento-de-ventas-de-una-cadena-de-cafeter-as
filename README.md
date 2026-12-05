@@ -33,8 +33,9 @@ Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumi
 - Evolución temporal de las ventas: Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
  
 - Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los períodos de mayor actividad comercial.
+
  
-- Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría, además filtré los 15 principales tipos de producto con mejores rendimiento en transacciones e ingresos.
+- Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría. Además, seleccioné los 15 tipos de producto con mayor número de transacciones para evaluar sus ingresos y comparar su desempeño.
  
 - Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de las cafeterías. 
 

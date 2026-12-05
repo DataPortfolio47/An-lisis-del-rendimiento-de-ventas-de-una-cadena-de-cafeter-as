@@ -27,8 +27,8 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 ## 🧠 Metodología de análisis
 
 
-El proceso de este proyecto comenzó con la exploración de un conjunto de datos, que tiene 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios e ingresos.  
-Después, organicé en detalle los datos en tablas dinámicas, gráficos dinámicos y filtrado para analizar diferentes aspectos del negocio: 
+El proceso de este proyecto comenzó con la exploración de un conjunto de datos, compuesto por 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios e ingresos.
+Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumir, organizar y analizar diferentes aspectos del negocio 
 
 - Evolución temporal de las ventas: Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
  

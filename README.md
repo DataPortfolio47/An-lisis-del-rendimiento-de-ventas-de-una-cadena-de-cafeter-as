@@ -28,7 +28,7 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 
 
 El proceso de este proyecto comenzó con la exploración de un conjunto de datos, que tiene 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios, ingresos y de las tres sucursales de cafeterías. 
-Después, organicé en detalle los datos de las cafeterías en tablas dinámicas para analizar diferentes aspectos del negocio: 
+Después, organicé en detalle los datos en tablas dinámicas para analizar diferentes aspectos del negocio: 
 
 - Evolución temporal de las ventas: Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
  

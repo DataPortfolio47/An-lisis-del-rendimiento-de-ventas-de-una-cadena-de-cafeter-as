@@ -34,8 +34,7 @@ Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumi
  
 - Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los períodos de mayor actividad comercial.
 
- 
-- Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría. Además, seleccioné los 15 tipos de producto con mayor número de transacciones para evaluar sus ingresos y comparar su desempeño.
+- Desempeño de productos y categorías: Analicé la cantidad de transacciones por categoría de producto usando una tabla dinámica y su gráfico correspondiente. También hice un ranking de los 15 tipos de producto según su número de transacciones. Comparé los ingresos generados por cada uno para evaluar su desempeño comercial. 
  
 - Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de las cafeterías. 
 

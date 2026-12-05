@@ -40,6 +40,6 @@ Después, organicé en detalle los datos en tablas dinámicas, gráficos dinámi
 
 Con base en estos resultados obtenidos, construí cinco indicadores clave de rendimiento: ingresos totales, número de transacciones, unidades vendidas, ticket promedio y crecimiento de ingresos. Por último, desarrollé un panel interactivo que integra los indicadores, los gráficos y el segmentador de datos.
 
-El resultado es una herramienta de visualización que permite explorar el rendimiento comercial de cada una de las sucursales, reconocer patrones de consumo y convertir los datos transaccionales en información útil para el análisis del negocio. 
+
 
 

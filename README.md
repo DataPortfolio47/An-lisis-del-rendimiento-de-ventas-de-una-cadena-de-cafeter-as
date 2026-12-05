@@ -36,7 +36,7 @@ Después, organicé en detalle los datos en tablas dinámicas para analizar dife
  
 - Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría, además filtré los 15 principales tipos de producto con mejores rendimiento en transacciones e ingresos.
  
-- Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de cafeterías. 
+- Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de las cafeterías. 
 
 Con base en estos resultados obtenidos, construí cinco indicadores clave de rendimiento: ingresos totales, número de transacciones, unidades vendidas, ticket promedio y crecimiento de ingresos. Por último, desarrollé un panel interactivo que integra los indicadores, los gráficos y el segmentador de datos.
 

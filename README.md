@@ -24,8 +24,9 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 
 - Formato condicional: Se aplicó una semaforización a la tabla de los 15 tipos de producto principales para facilitar la identificación del desempeño relativo de los productos por número de transacciones e ingresos. 
 
-## <img width="16" height="16" alt="encuesta" src="https://github.com/user-attachments/assets/4b9980b7-ea8b-4985-92cd-836114a320eb" />
-Metodología de análisis
+## Metodología de análisis 
+<img width="32" height="32" alt="analisis-de-procesos" src="https://github.com/user-attachments/assets/5103e4ab-e9b2-4d0d-a098-8eed907a5f5f" />
+
 
 El proceso de este proyecto comenzó con la exploración de un conjunto de datos, que tiene 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios, ingresos y de las tres sucursales de cafeterías. 
 Después, organicé en detalle los datos de las cafeterías en tablas dinámicas para analizar diferentes aspectos del negocio: 

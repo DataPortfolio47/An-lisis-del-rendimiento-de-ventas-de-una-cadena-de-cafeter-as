@@ -32,7 +32,7 @@ Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumi
 
 - Evolución temporal de las ventas: Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
  
-- Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los momentos de mayor actividad de los clientes.
+- Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los períodos de mayor actividad comercial.
  
 - Desempeño de productos y categorías: Comparé el número de transacciones y los ingresos por categoría, además filtré los 15 principales tipos de producto con mejores rendimiento en transacciones e ingresos.
  

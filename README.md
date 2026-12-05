@@ -41,5 +41,7 @@ Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumi
 Con base en estos resultados obtenidos, construí cinco indicadores clave de rendimiento: ingresos totales, número de transacciones, unidades vendidas, ticket promedio y crecimiento de ingresos. Por último, desarrollé un panel interactivo que integra los indicadores, los gráficos y el segmentador de datos.
 
 
+## 📊 Visualización de resultados 
+
 
 

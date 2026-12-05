@@ -18,7 +18,7 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 
 ## 🛠️ Herramientas Utilizadas
 
-- Microsoft Excel: Usado para explorar y organizar los datos, crear tablas dinámicas, calcular indicadores clave de desempeño (KPIs), elaborar gráficos y desarrollar el dashboard interactivo.
+- Microsoft Excel: Usado para explorar y organizar los datos, crear tablas dinámicas, calcular indicadores clave de desempeño (KPIs), elaborar gráficos dinámicos y desarrollar el dashboard interactivo.
 
 - Tablas dinámicas y segmentación de datos: Resumen y comparación de las ventas por período, categoría, producto, día, horario y ubicación de las sucursales.
 

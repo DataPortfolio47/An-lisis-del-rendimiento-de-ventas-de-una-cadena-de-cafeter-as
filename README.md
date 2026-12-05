@@ -24,7 +24,7 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 
 - Formato condicional: Se aplicó una semaforización a la tabla de los 15 tipos de producto principales para facilitar la identificación del desempeño relativo de los productos por número de transacciones e ingresos. 
 
-## 📊 Metodología de análisis
+## 🧠 Metodología de análisis
 
 
 El proceso de este proyecto comenzó con la exploración de un conjunto de datos, que tiene 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios, ingresos y de las tres sucursales de cafeterías. 

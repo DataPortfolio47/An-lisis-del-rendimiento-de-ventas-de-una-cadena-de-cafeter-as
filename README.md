@@ -43,5 +43,5 @@ Con base en estos resultados obtenidos, construí cinco indicadores clave de ren
 
 ## 📊 Visualización de resultados 
 
-<img src="Imágenes/Dashboard-overview.png" alt="Vista general del dashboard" width="800">
+<img src="Imágenes/Dashboard-overview.png" alt="Vista general del dashboard" width="850">
 

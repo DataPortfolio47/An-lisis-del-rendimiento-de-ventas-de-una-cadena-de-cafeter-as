@@ -43,5 +43,4 @@ Con base en estos resultados obtenidos, construí cinco indicadores clave de ren
 
 ## 📊 Visualización de resultados 
 
-hika
 

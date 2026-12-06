@@ -48,3 +48,8 @@ Con base en estos resultados obtenidos, construí cinco indicadores clave de ren
 <img src="Imágenes/Dashboard-overview.png" alt="Vista general del dashboard" width="850">
 <img src="Imágenes/Dashboard-overview_2.png" alt="Vista general del dashboard_2" width="850">
 
+Esta visualización muestra los cinco KPIs principales: ingresos totales, número de transacciones, unidades vendidas, ticket promedio y crecimiento de ingresos. También incluye gráficos de evolución mensual, actividad por día y hora y transacciones por categoría. Hay un filtro interactivo para consultar cada sucursal.
+
+El objetivo es ofrecer una visión general del desempeño comercial y ayudar a comparar las diferentes ubicaciones.
+
+

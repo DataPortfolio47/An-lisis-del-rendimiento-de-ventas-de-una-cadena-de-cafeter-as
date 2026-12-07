@@ -59,7 +59,11 @@ Este gráfico de líneas muestra cómo han cambiado los ingresos entre enero y j
 Esta comparación ayuda a identificar cómo han evolucionado los ingresos durante un periodo de seis meses. También brinda información para evaluar el desempeño comercial y explorar posibles oportunidades de crecimiento.
 
 
-### Evolución mensual de los ingresos: crecimiento del 105.1% en la sucursal Lower Manhattan
+### Patrones de actividad comercial por días y horas
+
+<img src="Imágenes/Gráficos-de-actividad-por-días-horas.png" alt="Gráfico de actividad por días y horas" width="360">
+
+Estos gráficos de barras muestran los períodos de mayor actividad comercial. Los lunes tuvieron el mayor número de transacciones. A las 10:00 a. m., se observó el horario de mayor actividad. Se puede usar esta información como referencia para mejorar la planificación de turnos del personal, la disponibilidad de productos y la organización de las operaciones diarias.
 
 
 

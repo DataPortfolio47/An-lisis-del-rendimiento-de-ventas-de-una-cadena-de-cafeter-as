@@ -53,4 +53,16 @@ Esta visualización muestra los cinco KPIs principales: ingresos totales, númer
 El objetivo es ofrecer una visión general del desempeño comercial y ayudar a comparar las diferentes ubicaciones.
 
 
+### Evolución mensual de los ingresos: crecimiento del 105.1% en la sucursal Lower Manhattan
+
+<img src="Imágenes/Gráfico-de-ingresos-mensuales.png" alt="Gráfico de ingresos mensuales" width="450">
+
+Este gráfico de líneas muestra cómo han cambiado los ingresos entre enero y junio del año 2023. Se puede ver una tendencia en aumento durante los últimos meses del período, pasando de 27,000 dólares en enero a 54,000 dólares en junio.
+Esta comparación ayuda a identificar cómo han evolucionado los ingresos durante un periodo de seis meses. También brinda información para evaluar el desempeño comercial y explorar posibles oportunidades de crecimiento.
+
+
+
+
+
+
 

@@ -80,7 +80,7 @@ A partir del análisis realizado, se identificaron las siguientes conclusiones:
 
 - **Crecimiento de ingresos:** “Lower Manhattan” experimentó un incremento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
 
-- **Productos destacados:** “Barista Espresso” lideró el Top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
+- **Productos destacados:** “Barista Espresso” lideró el top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
 
 - **Categorías líderes:** "Coffee y Tea" encabezaron el volumen de transacciones en todas las sucursales analizadas, como Lower Manhattan, Astoria y Hell's Kitchen.
 

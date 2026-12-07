@@ -66,7 +66,7 @@ Esta comparación ayuda a identificar cómo han evolucionado los ingresos durant
 Estos gráficos de barras muestran los períodos de mayor actividad comercial. Los lunes tuvieron el mayor número de transacciones. A las 10:00 a. m., se observó el horario de mayor actividad. Se puede usar esta información como referencia para mejorar la planificación de turnos del personal, la disponibilidad de productos y la organización de las operaciones diarias.
 
 
-### Productos destacados: análisis del top 15
+### Productos destacados 
 
 <img src="Imágenes/Tabla-top-15-productos-destacados.png" alt="Tabla top 15 de productos destacados" width="450">
 

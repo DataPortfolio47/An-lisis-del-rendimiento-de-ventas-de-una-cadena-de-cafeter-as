@@ -103,7 +103,7 @@ A partir de los hallazgos obtenidos, se identifican varias oportunidades que pue
 - Estrategias comerciales: Examinar los productos que generan ingresos significativos con un menor número de transacciones. Esto permite evaluar oportunidades de promoción y estrategias de venta adicional.
 
 
-- Evaluación de sucursales: Profundizar en las diferencias de rendimiento entre establecimientos. Esto ayuda a identificar prácticas que se puedan replicar en otras ubicaciones.
+- Evaluación de sucursales: Profundizar en las diferencias de rendimiento entre sucursales. Esto ayuda a identificar prácticas que se puedan replicar en otras ubicaciones.
 
 
 

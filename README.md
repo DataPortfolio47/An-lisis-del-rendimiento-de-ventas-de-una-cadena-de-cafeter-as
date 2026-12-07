@@ -61,9 +61,20 @@ Esta comparación ayuda a identificar cómo han evolucionado los ingresos durant
 
 ### Patrones de actividad comercial por días y horas
 
-<img src="Imágenes/Gráficos-de-actividad-por-días-horas.png" alt="Gráfico de actividad por días y horas" width="360">
+<img src="Imágenes/Gráficos-de-actividad-por-días-horas.png" alt="Gráfico de actividad por días y horas" width="800">
 
 Estos gráficos de barras muestran los períodos de mayor actividad comercial. Los lunes tuvieron el mayor número de transacciones. A las 10:00 a. m., se observó el horario de mayor actividad. Se puede usar esta información como referencia para mejorar la planificación de turnos del personal, la disponibilidad de productos y la organización de las operaciones diarias.
+
+
+### Productos destacados: análisis del top 15
+
+<img src="Imágenes/Tabla-top-15-productos-destacados.png" alt="Tabla top 15 de productos destacados" width="450">
+
+La tabla muestra los 15 productos principales con más presencia en el análisis. También indica el número de transacciones y los ingresos generados de los productos. “Barista Espresso” ocupa la primera posición, con 5,320 transacciones y 31,051 dólares generados en ingresos.
+Además, se agregó un sistema de semaforización mediante formato condicional para distinguir visualmente los productos según su rendimiento en ambas métricas. Esta comparación ayuda a identificar los productos destacados y a ver las diferencias entre popularidad y generación de ingresos.
+
+
+
 
 
 

@@ -86,7 +86,25 @@ A partir del análisis realizado, se identificaron las siguientes conclusiones:
 
 - Patrones temporales: Los lunes a las 10:00 a. m. (Lower Manhattan) concentraron los mayores niveles de actividad comercial, lo que muestra patrones de consumo que pueden ser útiles para la planificación operativa.
   
-- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada establecimiento.  
+- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada establecimiento.
+
+
+ ### Oportunidades de mejora
+
+A partir de los hallazgos obtenidos, se identifican varias oportunidades que pueden ayudar a mejorar la gestión comercial de la cadena de cafeterías.
+
+
+- Optimización de inventario: Priorizar el seguimiento de las categorías y productos que más aportan a los ingresos. Esto ayuda a mantener una buena disponibilidad y reduce los posibles faltantes.
+
+
+- Planificación operativa: Usar los patrones de actividad por día y horario para organizar los turnos del personal y distribuir mejor los recursos durante las horas de mayor demanda.
+
+
+- Estrategias comerciales: Examinar los productos que generan ingresos significativos con un menor número de transacciones. Esto permite evaluar oportunidades de promoción y estrategias de venta adicional.
+
+
+- Evaluación de sucursales: Profundizar en las diferencias de rendimiento entre establecimientos. Esto ayuda a identificar prácticas que se puedan replicar en otras ubicaciones.
+
 
 
 

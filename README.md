@@ -80,7 +80,7 @@ A partir del análisis realizado, se identificaron las siguientes conclusiones:
 
 - **Crecimiento de ingresos:** “Lower Manhattan” experimentó un incremento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
 
-- **Concentración de ingresos por categoría:** “Coffee” y “Tea” representaron aproximadamente el 67.2% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial. También en otras sucursales como "Astoria" y "Hell's Kitchen" las categorías de producto “Coffee” y “Tea” representaron la mayor cantidad de transacciones.   
+- **Concentración de ingresos por categoría:** “Coffee” y “Tea” representaron la mayor cantidad de transacciones y aproximadamente el 67.2% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial. También en otras sucursales como "Astoria" y "Hell's Kitchen" las categorías de producto “Coffee” y “Tea” representaron la mayor cantidad de transacciones.   
 
 - **Productos destacados:** “Barista Espresso” lideró el Top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
 

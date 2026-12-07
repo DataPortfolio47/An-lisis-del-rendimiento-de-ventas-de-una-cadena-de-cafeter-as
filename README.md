@@ -13,7 +13,7 @@ En la sucursal de "Lower Manhattan", los ingresos aumentaron de 26,543 dólares 
 
 Por otro lado, se encontró que los lunes registraron la mayor actividad comercial, con aproximadamente 7,136 transacciones. La hora de mayor flujo de actividad fue a las 10:00 a. m., con aproximadamente 6,297 transacciones. Estos resultados ayudan a reconocer patrones temporales de consumo y diferencias en el desempeño de los productos y categorías.
 
-#### Nota: Los resultados de este apartado corresponden a "Lower Manhattan", la sucursal seleccionada durante el análisis. El dashboard permite cambiar la sucursal mediante un filtro interactivo.
+**Nota:** Los resultados de este apartado corresponden a "Lower Manhattan", la sucursal seleccionada durante el análisis. El dashboard permite cambiar la sucursal mediante un filtro interactivo.
 
 
 ## 🛠️ Herramientas Utilizadas

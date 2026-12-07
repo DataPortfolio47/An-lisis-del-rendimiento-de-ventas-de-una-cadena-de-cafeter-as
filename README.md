@@ -74,6 +74,21 @@ La tabla muestra los 15 productos principales con más presencia en el análisis
 Además, se agregó un sistema de semaforización mediante formato condicional para distinguir visualmente los productos según su rendimiento en ambas métricas. Esta comparación ayuda a identificar los productos destacados y a ver las diferencias entre popularidad y generación de ingresos.
 
 
+### Conclusiones principales
+
+A partir del análisis realizado, se identificaron las siguientes conclusiones:  
+
+- Crecimiento de ingresos: “Lower Manhattan” tuvo un aumento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
+ 
+- Concentración de ingresos por categoría: “Coffee” y “Tea” representaron aproximadamente el 66.4% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial.
+
+- Productos destacados: “Barista Espresso” lideró el Top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
+
+- Patrones temporales: Los lunes a las 10:00 a. m. (Lower Manhattan) concentraron los mayores niveles de actividad comercial, lo que muestra patrones de consumo que pueden ser útiles para la planificación operativa.
+  
+- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada establecimiento.  
+
+
 
 
 

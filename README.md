@@ -30,13 +30,13 @@ Por otro lado, se encontró que los lunes registraron la mayor actividad comerci
 El proceso de este proyecto comenzó con la exploración de un conjunto de datos, compuesto por 149,116 registros y 15 campos relacionados con transacciones, fechas, horarios, cantidades, productos, categorías, precios e ingresos.
 Después, utilicé tablas dinámicas, gráficos dinámicos y filtros para resumir, organizar y analizar diferentes aspectos del negocio: 
 
-- Evolución temporal de las ventas: Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
+- **Evolución temporal de las ventas:** Agrupé los ingresos por mes para identificar tendencias y calcular la variación porcentual entre enero y junio.
  
-- Comportamiento de compra: Analicé el número de transacciones por día de la semana y hora del día para identificar los períodos de mayor actividad comercial.
+- **Comportamiento de compra:** Analicé el número de transacciones por día de la semana y hora del día para identificar los períodos de mayor actividad comercial.
 
-- Desempeño de productos y categorías: Analicé la cantidad de transacciones por categoría de producto usando una tabla dinámica y su gráfico correspondiente. También hice un ranking de los 15 tipos de producto según su número de transacciones. Comparé los ingresos generados por cada uno para evaluar su desempeño comercial. 
+- **Desempeño de productos y categorías:** Analicé la cantidad de transacciones por categoría de producto usando una tabla dinámica y su gráfico correspondiente. También hice un ranking de los 15 tipos de producto según su número de transacciones. Comparé los ingresos generados por cada uno para evaluar su desempeño comercial. 
  
-- Análisis por sucursal: Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de las cafeterías. 
+- **Análisis por sucursal:** Realicé una segmentación de datos basada en la ubicación de cada sucursal para revisar individualmente el comportamiento de ventas de cada una de las sucursales de las cafeterías. 
 
 Con base en estos resultados obtenidos, construí cinco indicadores clave de rendimiento: ingresos totales, número de transacciones, unidades vendidas, ticket promedio y crecimiento de ingresos. Por último, desarrollé un panel interactivo que integra los indicadores, los gráficos y el segmentador de datos.
 
@@ -78,32 +78,28 @@ Además, se agregó un sistema de semaforización mediante formato condicional p
 
 A partir del análisis realizado, se identificaron las siguientes conclusiones:  
 
-- Crecimiento de ingresos: “Lower Manhattan” tuvo un aumento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
+- **Crecimiento de ingresos:** “Lower Manhattan” tuvo un aumento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
  
-- Concentración de ingresos por categoría: “Coffee” y “Tea” representaron aproximadamente el 66.4% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial.
+- **Concentración de ingresos por categoría:** “Coffee” y “Tea” representaron aproximadamente el 66.4% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial.
 
-- Productos destacados: “Barista Espresso” lideró el Top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
+- **Productos destacados:** “Barista Espresso” lideró el Top 15, con 5,320 transacciones y 31,051 dólares en ingresos. Sin embargo, otros productos, como “Hot Chocolate”, también generaron ingresos importantes a pesar de tener un menor número de transacciones.
 
-- Patrones temporales: Los lunes a las 10:00 a. m. (Lower Manhattan) concentraron los mayores niveles de actividad comercial, lo que muestra patrones de consumo que pueden ser útiles para la planificación operativa.
+- **Patrones temporales:** Los lunes a las 10:00 a. m. (Lower Manhattan) concentraron los mayores niveles de actividad comercial, lo que muestra patrones de consumo que pueden ser útiles para la planificación operativa.
   
-- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada sucursal.
+- **Diferencias entre sucursales:** “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada sucursal.
 
 
  ### Oportunidades de mejora
 
 A partir de los hallazgos obtenidos, se identifican varias oportunidades que pueden ayudar a mejorar la gestión comercial de la cadena de cafeterías.
 
+- **Optimización de inventario:** Priorizar el seguimiento de las categorías y productos que más aportan a los ingresos. Esto ayuda a mantener una buena disponibilidad y reduce los posibles faltantes.
 
-- Optimización de inventario: Priorizar el seguimiento de las categorías y productos que más aportan a los ingresos. Esto ayuda a mantener una buena disponibilidad y reduce los posibles faltantes.
+- **Planificación operativa:** Usar los patrones de actividad por día y horario para organizar los turnos del personal y distribuir mejor los recursos durante las horas de mayor demanda.
 
+- **Estrategias comerciales:** Examinar los productos que generan ingresos significativos con un menor número de transacciones. Esto permite evaluar oportunidades de promoción y estrategias de venta adicional.
 
-- Planificación operativa: Usar los patrones de actividad por día y horario para organizar los turnos del personal y distribuir mejor los recursos durante las horas de mayor demanda.
-
-
-- Estrategias comerciales: Examinar los productos que generan ingresos significativos con un menor número de transacciones. Esto permite evaluar oportunidades de promoción y estrategias de venta adicional.
-
-
-- Evaluación de sucursales: Profundizar en las diferencias de rendimiento entre sucursales. Esto ayuda a identificar prácticas que se puedan replicar en otras ubicaciones.
+- **Evaluación de sucursales:** Profundizar en las diferencias de rendimiento entre sucursales. Esto ayuda a identificar prácticas que se puedan replicar en otras ubicaciones.
 
 
 

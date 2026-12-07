@@ -84,7 +84,7 @@ A partir del análisis realizado, se identificaron las siguientes conclusiones:
 
 - **Categorías líderes:** "Coffee y Tea" encabezaron el volumen de transacciones en todas las sucursales analizadas, como Lower Manhattan, Astoria y Hell's Kitchen.
 
-- **Impacto en ingresos:** En "Lower Manhattan", estas dos categorías(Coffee y Tea) representaron aproximadamente el 67.2 % de los ingresos totales.
+- **Impacto en ingresos:** En "Lower Manhattan", estas dos categorías (Coffee y Tea) representaron aproximadamente el 67.2 % de los ingresos totales.
 
 - **Horas pico:** Las 10:00 a. m. registraron la mayor actividad comercial en todas las tiendas. Hubo un notable aumento los lunes en Lower Manhattan.
   

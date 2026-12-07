@@ -9,7 +9,7 @@ El objetivo principal de este proyecto es ayudar a los equipos administrativos d
 
 ## 🔍  Principales Hallazgos 
  
-En la sucursal de "Lower Manhattan", los ingresos aumentaron de 26,543 dólares en enero a 54,445 dólares en junio, lo que representa un crecimiento acumulado del 105.1%. Además, las categorías de "Coffee" y "Tea" concentraron aproximadamente el 67.2% de las transacciones. "Barista Espresso" lideró el ranking de los 15 tipos de producto analizados, tanto en número de transacciones como en ingresos. 
+En la sucursal de "Lower Manhattan", los ingresos aumentaron de 26,543 dólares en enero a 54,445 dólares en junio. Además, las categorías de "Coffee" y "Tea" concentraron aproximadamente el 67.2% de las transacciones. "Barista Espresso" lideró el ranking de los 15 tipos de producto analizados, tanto en número de transacciones como en ingresos. 
 
 Por otro lado, se encontró que los lunes registraron la mayor actividad comercial, con aproximadamente 7,136 transacciones. La hora de mayor flujo de actividad fue a las 10:00 a. m., con aproximadamente 6,297 transacciones. Estos resultados ayudan a reconocer patrones temporales de consumo y diferencias en el desempeño de los productos y categorías.
 
@@ -78,7 +78,7 @@ Además, se agregó un sistema de semaforización mediante formato condicional p
 
 A partir del análisis realizado, se identificaron las siguientes conclusiones:  
 
-- **Crecimiento de ingresos:** “Lower Manhattan” tuvo el mayor aumento con un 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
+- **Crecimiento de ingresos:** “Lower Manhattan” experimentó un incremento del 105.1% en sus ingresos entre enero y junio de 2023, mostrando una evolución positiva durante el período analizado.
 
 - **Concentración de ingresos por categoría:** “Coffee” y “Tea” representaron aproximadamente el 67.2% de los ingresos de “Lower Manhattan”, siendo las categorías con mayor contribución comercial. También en otras sucursales como "Astoria" y "Hell's Kitchen" las categorías de producto “Coffee” y “Tea” representaron la mayor cantidad de transacciones.   
 

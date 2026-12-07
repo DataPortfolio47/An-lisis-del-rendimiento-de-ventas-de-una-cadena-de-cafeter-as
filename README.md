@@ -86,7 +86,7 @@ A partir del análisis realizado, se identificaron las siguientes conclusiones:
 
 - Patrones temporales: Los lunes a las 10:00 a. m. (Lower Manhattan) concentraron los mayores niveles de actividad comercial, lo que muestra patrones de consumo que pueden ser útiles para la planificación operativa.
   
-- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada establecimiento.
+- Diferencias entre sucursales: “Hell's Kitchen” tuvo los mayores ingresos totales, con 236,511 dólares, seguida de “Astoria” y “Lower Manhattan”. Esto ayuda a identificar las diferencias en el desempeño comercial de cada sucursal.
 
 
  ### Oportunidades de mejora

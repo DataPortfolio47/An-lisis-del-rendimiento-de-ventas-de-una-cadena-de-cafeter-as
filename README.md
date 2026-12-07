@@ -71,7 +71,7 @@ Estos gráficos de barras muestran los períodos de mayor actividad comercial. L
 <img src="Imágenes/Tabla-top-15-productos-destacados.png" alt="Tabla top 15 de productos destacados" width="450">
 
 La tabla muestra los 15 productos principales con más presencia en el análisis. También indica el número de transacciones y los ingresos generados de los productos. “Barista Espresso” ocupa la primera posición, con 5,320 transacciones y 31,051 dólares generados en ingresos.
-Además, se agregó un sistema de semaforización mediante formato condicional para distinguir visualmente los productos según su rendimiento en ambas métricas. Esta comparación ayuda a identificar los productos destacados y a ver las diferencias entre popularidad y generación de ingresos.
+Además, se agregó un sistema de semaforización mediante formato condicional para distinguir visualmente los productos según su rendimiento en ambas métricas. 
 
 
 ### Conclusiones principales

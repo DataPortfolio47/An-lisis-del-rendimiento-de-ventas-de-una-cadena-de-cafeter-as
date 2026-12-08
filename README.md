@@ -1,4 +1,4 @@
-# 📊 Análisis de Ventas y Patrones Operativos en Cafetería
+# 📊 Análisis del rendimiento de ventas de una cadena de cafeterías
 
 
 ## Contexto del Proyecto
